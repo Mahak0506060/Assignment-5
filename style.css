@@ -1,0 +1,56 @@
+header {
+    background-image: url(background.png);
+    background-color: black;
+     padding-left: 50px;
+
+}
+
+.navigation a {
+    text-decoration: none;
+    color: white;
+    padding-bottom: 50px;
+
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+}
+
+.home {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    position: relative;
+   
+    
+}
+
+.about {
+    color: white;
+    padding-bottom: 50px;
+    
+
+}
+
+.home2 a {
+
+    color: white;
+}
+.class1{
+    display: flex;
+    justify-content: space-evenly;
+}
+.sectiondivs{
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 350px;
+    justify-content: space-between;
+   padding-bottom: 50px;
+    padding-right: 350px;
+    
+}
+.section2{
+    background-color: #F7F6F2;
+    
+}
